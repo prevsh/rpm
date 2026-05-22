@@ -1,0 +1,7 @@
+[prev-stable]
+name=Prev CLI Stable - $basearch
+baseurl=https://github.com/prevsh/rpm/raw/main/stable/$basearch
+enabled=1
+gpgcheck=1
+repo_gpgcheck=1
+gpgkey=https://github.com/prevsh/rpm/raw/main/gpg.key
